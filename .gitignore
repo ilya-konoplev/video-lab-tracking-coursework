@@ -1,0 +1,78 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# --- Виртуальные окружения ---
+# .venv/ игнорируем (пересоздаётся из uv.lock), а .python-version и uv.lock
+# храним в git — они фиксируют версию Python и точные версии пакетов.
+.venv/
+venv/
+env/
+
+# --- Инструменты ---
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.ruff_cache/
+
+# --- macOS ---
+.DS_Store
+
+# --- IDE ---
+.idea/
+.vscode/
+
+# --- Локальные настройки и секреты ---
+/.claude/
+/.codex/
+.env
+.env.*
+!/.env.example
+/.streamlit/secrets.toml
+*.pem
+*.key
+*.p12
+*.pfx
+*.sqlite*
+*.db
+*.db-wal
+*.db-shm
+*.log
+
+# --- Локальные рабочие материалы ---
+/МАСТЕР_ДОКУМЕНТ*.md
+/my_plan.md
+/Отчетность/
+/output/
+
+# --- Исходные съёмки и локальные замеры ---
+/data/*
+!/data/videos/
+!/data/results/
+/data/videos/*
+!/data/videos/.gitkeep
+!/data/videos/README.md
+!/data/videos/inbox/
+/data/videos/inbox/*
+!/data/videos/inbox/README.md
+!/data/videos/26,11,26/
+/data/videos/26,11,26/*
+!/data/videos/26,11,26/intervals.csv
+
+# --- Выходные артефакты анализа ---
+# Результаты воспроизводимы из видео, в git не храним (кроме .gitkeep).
+data/results/*
+!data/results/.gitkeep
+
+# --- ML: датасеты и веса моделей (тяжёлые, не в git) ---
+# Датасеты (изображения/видео/разметка) и веса моделей (*.pt) храним локально
+# или в облаке. В git — только структура папок.
+datasets/*
+!datasets/.gitkeep
+models/*
+!models/.gitkeep
+*.pt

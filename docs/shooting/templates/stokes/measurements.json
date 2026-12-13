@@ -1,0 +1,20 @@
+{
+  "stokes_01.mp4": {
+    "model": "stokes",
+    "fps": null,
+    "fps_rel_unc": null,
+    "start_s": 0,
+    "end_s": null,
+    "diameter_m": null,
+    "diameter_unc_m": null,
+    "sphere_density_kg_m3": null,
+    "sphere_density_unc_kg_m3": null,
+    "fluid_density_kg_m3": null,
+    "fluid_density_unc_kg_m3": null,
+    "vessel_width_m": null,
+    "g_unc_m_s2": null,
+    "ball_config": null,
+    "ruler": "ruler_stokes_01.json",
+    "g_m_s2": 9.81
+  }
+}

@@ -1,0 +1,21 @@
+source,video,model,status,period_s,g_m_s2,k_n_m,valid_frames,frames,reason,report,acceleration_m_s2,mu,result
+synthetic,atwood_clean_down.mp4,atwood,ok,,9.816949582191334,,53,53,,atwood_clean_down.mp4/result.json,1.4874166033623228,,atwood_clean_down.mp4/result.json
+synthetic,atwood_degraded_up.mp4,atwood,ok,,9.808939044156585,,45,53,,atwood_degraded_up.mp4/result.json,-1.7634047719832064,,atwood_degraded_up.mp4/result.json
+synthetic,bounce_clean.mp4,bounce,ok,,9.808933291703978,,296,296,,bounce_clean.mp4/result.json,,,bounce_clean.mp4/result.json
+synthetic,collision_clean.mp4,collision,ok,,,,63,63,,collision_clean.mp4/result.json,,,collision_clean.mp4/result.json
+synthetic,collision_degraded_loss.mp4,collision,ok,,,,53,63,,collision_degraded_loss.mp4/result.json,,,collision_degraded_loss.mp4/result.json
+synthetic,coupled_clean.mp4,coupled,ok,,,,360,360,,coupled_clean.mp4/result.json,,,coupled_clean.mp4/result.json
+synthetic,coupled_degraded.mp4,coupled,ok,,,,306,360,,coupled_degraded.mp4/result.json,,,coupled_degraded.mp4/result.json
+synthetic,coupled_single_mode.mp4,coupled,needs_measurement,,,,360,360,Противофазная мода. Амплитуда мала или одиночная синусоида не описывает колебание.,coupled_single_mode.mp4/result.json,,,coupled_single_mode.mp4/result.json
+synthetic,fall_clean.mp4,fall,ok,,9.80636252399482,,60,60,,fall_clean.mp4/result.json,,,fall_clean.mp4/result.json
+synthetic,fall_damaged.mp4,fall,error,,,,,,Не удалось открыть видео: data/results/synthetic-mechanics/inbox/fall_damaged.mp4,fall_damaged.mp4/result.json,,,fall_damaged.mp4/result.json
+synthetic,incline_clean_accelerating.mp4,incline,ok,,,,49,49,,incline_clean_accelerating.mp4/incline.json,1.4978049702530456,0.297842323691239,incline_clean_accelerating.mp4/result.json
+synthetic,incline_clean_decelerating.mp4,incline,ok,,,,49,49,,incline_clean_decelerating.mp4/incline.json,-0.7976668516411572,0.556025088408738,incline_clean_decelerating.mp4/result.json
+synthetic,incline_degraded.mp4,incline,ok,,,,42,49,,incline_degraded.mp4/incline.json,1.4905691760178719,0.29865616829727837,incline_degraded.mp4/result.json
+synthetic,pendulum_clean.mp4,pendulum,ok,1.5538493970619578,9.81054512891011,,373,373,,pendulum_clean.mp4/pendulum.json,,,pendulum_clean.mp4/result.json
+synthetic,projectile_clean_right.mp4,projectile,ok,,9.81015269344528,,49,49,,projectile_clean_right.mp4/result.json,,,projectile_clean_right.mp4/result.json
+synthetic,projectile_degraded_left.mp4,projectile,ok,,9.789666836014263,,42,49,,projectile_degraded_left.mp4/result.json,,,projectile_degraded_left.mp4/result.json
+synthetic,spring_clean.mp4,spring,ok,1.0179789614531969,,8.00021072391509,244,244,,spring_clean.mp4/spring.json,,,spring_clean.mp4/result.json
+synthetic,stokes_clean.mp4,stokes,ok,,,,114,114,,stokes_clean.mp4/result.json,,,stokes_clean.mp4/result.json
+synthetic,stokes_degraded.mp4,stokes,ok,,,,97,114,,stokes_degraded.mp4/result.json,,,stokes_degraded.mp4/result.json
+synthetic,stokes_missing_diameter.mp4,stokes,needs_measurement,,,,114,114,"Укажите диаметр шарика, его плотность и плотность жидкости.",stokes_missing_diameter.mp4/result.json,,,stokes_missing_diameter.mp4/result.json

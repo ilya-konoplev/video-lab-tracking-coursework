@@ -1,0 +1,13 @@
+{
+  "pendulum_01.mp4": {
+    "model": "pendulum",
+    "fps": null,
+    "fps_rel_unc": null,
+    "start_s": 0,
+    "end_s": null,
+    "length_m": null,
+    "length_unc_m": null,
+    "bob_config": null,
+    "pivot_config": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "projectile_01.mp4": {
+    "model": "projectile",
+    "fps": null,
+    "fps_rel_unc": null,
+    "start_s": 0,
+    "end_s": null,
+    "ball_config": null,
+    "launch_s": null,
+    "launch_unc_s": null,
+    "ruler_axis": "horizontal",
+    "ruler": "ruler_projectile_01.json"
+  }
+}

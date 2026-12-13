@@ -1,0 +1,5 @@
+source,video,model,status,period_s,g_m_s2,k_n_m,valid_frames,frames,reason,report,acceleration_m_s2,mu,result
+recorded,IMG_0528.MOV,atwood,needs_measurement,,,,47,47,Отметьте две точки эталона в плоскости движения и укажите расстояние между ними.,IMG_0528.MOV/result.json,,,IMG_0528.MOV/result.json
+recorded,IMG_0529.MOV,atwood,needs_measurement,,,,52,52,Отметьте две точки эталона в плоскости движения и укажите расстояние между ними.,IMG_0529.MOV/result.json,,,IMG_0529.MOV/result.json
+recorded,IMG_0530.MOV,atwood,needs_measurement,,,,48,48,Отметьте две точки эталона в плоскости движения и укажите расстояние между ними.,IMG_0530.MOV/result.json,,,IMG_0530.MOV/result.json
+recorded,IMG_0531.MOV,atwood,needs_measurement,,,,65,65,Отметьте две точки эталона в плоскости движения и укажите расстояние между ними.,IMG_0531.MOV/result.json,,,IMG_0531.MOV/result.json

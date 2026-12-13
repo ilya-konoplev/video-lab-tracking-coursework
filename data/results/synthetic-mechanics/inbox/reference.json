@@ -1,0 +1,917 @@
+{
+  "incline_clean_accelerating.mp4": {
+    "a_m_s2": 1.5,
+    "mu_k": 0.2975954381301528,
+    "v0_m_s": 0.2,
+    "angle_deg": 25.0,
+    "g_m_s2": 9.81,
+    "scale_px_per_m": 650.0,
+    "capture_fps": 60,
+    "container_fps": 60,
+    "width_px": 768,
+    "height_px": 432,
+    "frames": 49,
+    "missing_frames": [],
+    "seed": null,
+    "jitter_std_px": 0.0,
+    "smear_width_px": 0,
+    "a_tolerance_m_s2": 0.04,
+    "mu_tolerance": 0.005,
+    "status": "ok",
+    "quantities": {
+      "acceleration_m_s2": {
+        "value": 1.5,
+        "abs_tol": 0.04
+      },
+      "mu": {
+        "value": 0.2975954381301528,
+        "abs_tol": 0.005
+      }
+    }
+  },
+  "incline_clean_decelerating.mp4": {
+    "a_m_s2": -0.8,
+    "mu_k": 0.5562875088349164,
+    "v0_m_s": 1.1,
+    "angle_deg": 25.0,
+    "g_m_s2": 9.81,
+    "scale_px_per_m": 650.0,
+    "capture_fps": 60,
+    "container_fps": 60,
+    "width_px": 768,
+    "height_px": 432,
+    "frames": 49,
+    "missing_frames": [],
+    "seed": null,
+    "jitter_std_px": 0.0,
+    "smear_width_px": 0,
+    "a_tolerance_m_s2": 0.04,
+    "mu_tolerance": 0.005,
+    "status": "ok",
+    "quantities": {
+      "acceleration_m_s2": {
+        "value": -0.8,
+        "abs_tol": 0.04
+      },
+      "mu": {
+        "value": 0.5562875088349164,
+        "abs_tol": 0.005
+      }
+    }
+  },
+  "incline_degraded.mp4": {
+    "a_m_s2": 1.5,
+    "mu_k": 0.2975954381301528,
+    "v0_m_s": 0.2,
+    "angle_deg": 25.0,
+    "g_m_s2": 9.81,
+    "scale_px_per_m": 650.0,
+    "capture_fps": 60,
+    "container_fps": 30,
+    "width_px": 768,
+    "height_px": 432,
+    "frames": 49,
+    "missing_frames": [
+      8,
+      9,
+      10,
+      23,
+      24,
+      35,
+      42
+    ],
+    "seed": 20261203,
+    "jitter_std_px": 1.0,
+    "smear_width_px": 6,
+    "a_tolerance_m_s2": 0.15,
+    "mu_tolerance": 0.02,
+    "status": "ok",
+    "quantities": {
+      "acceleration_m_s2": {
+        "value": 1.5,
+        "abs_tol": 0.15
+      },
+      "mu": {
+        "value": 0.2975954381301528,
+        "abs_tol": 0.02
+      }
+    }
+  },
+  "fall_clean.mp4": {
+    "status": "ok",
+    "quantities": {
+      "g_m_s2": {
+        "value": 9.81,
+        "abs_tol": 0.05
+      }
+    },
+    "parameters": {
+      "g_m_s2": 9.81,
+      "initial_center_px": [
+        155,
+        62
+      ],
+      "initial_speed_down_m_s": 0.2
+    },
+    "capture_fps": 120,
+    "container_fps": 120,
+    "frames": 60,
+    "width_px": 320,
+    "height_px": 700,
+    "scale_px_per_m": 450,
+    "marker_radii_px": [
+      10.0
+    ],
+    "missing_frames": [],
+    "seed": null,
+    "jitter_std_px": 0.0,
+    "smear_width_px": 0
+  },
+  "bounce_clean.mp4": {
+    "status": "ok",
+    "quantities": {
+      "g_m_s2": {
+        "value": 9.81,
+        "abs_tol": 0.05
+      },
+      "restitution_height": {
+        "value": 0.8,
+        "abs_tol": 0.02
+      },
+      "restitution_time": {
+        "value": 0.8,
+        "abs_tol": 0.02
+      }
+    },
+    "parameters": {
+      "g_m_s2": 9.81,
+      "initial_height_m": 0.7848000000000002,
+      "restitution": 0.8,
+      "contact_times_s": [
+        0.4,
+        1.04,
+        1.552,
+        1.9616000000000002,
+        2.28928
+      ],
+      "complete_rebounds": 4,
+      "floor_center_y_px": 480
+    },
+    "capture_fps": 120,
+    "container_fps": 120,
+    "frames": 296,
+    "width_px": 320,
+    "height_px": 530,
+    "scale_px_per_m": 500,
+    "marker_radii_px": [
+      10.0
+    ],
+    "missing_frames": [],
+    "seed": null,
+    "jitter_std_px": 0.0,
+    "smear_width_px": 0
+  },
+  "pendulum_clean.mp4": {
+    "status": "ok",
+    "quantities": {
+      "g_m_s2": {
+        "value": 9.81,
+        "abs_tol": 0.019620000000000002
+      },
+      "period_s": {
+        "value": 1.5538925691547856,
+        "abs_tol": 0.0015538925691547857
+      }
+    },
+    "parameters": {
+      "g_m_s2": 9.81,
+      "length_m": 0.6,
+      "amplitude_rad": 0.13,
+      "pivot_px": [
+        202,
+        44
+      ],
+      "motion": "linearized_pendulum"
+    },
+    "capture_fps": 30,
+    "container_fps": 30,
+    "frames": 373,
+    "width_px": 404,
+    "height_px": 340,
+    "scale_px_per_m": 400,
+    "marker_radii_px": [
+      10,
+      7
+    ],
+    "missing_frames": [],
+    "seed": null,
+    "jitter_std_px": 0.0,
+    "smear_width_px": 0
+  },
+  "spring_clean.mp4": {
+    "status": "ok",
+    "quantities": {
+      "stiffness_n_m": {
+        "value": 8.0,
+        "abs_tol": 0.16
+      },
+      "period_s": {
+        "value": 1.017992368396926,
+        "abs_tol": 0.010179923683969262
+      }
+    },
+    "parameters": {
+      "mass_kg": 0.2,
+      "spring_mass_kg": 0.03,
+      "effective_mass_kg": 0.21000000000000002,
+      "stiffness_n_m": 8.0,
+      "equilibrium_y_px": 150,
+      "amplitude_m": 0.065
+    },
+    "capture_fps": 30,
+    "container_fps": 30,
+    "frames": 244,
+    "width_px": 390,
+    "height_px": 310,
+    "scale_px_per_m": 400,
+    "marker_radii_px": [
+      10.0
+    ],
+    "missing_frames": [],
+    "seed": null,
+    "jitter_std_px": 0.0,
+    "smear_width_px": 0
+  },
+  "projectile_clean_right.mp4": {
+    "status": "ok",
+    "quantities": {
+      "g_m_s2": {
+        "value": 9.81,
+        "abs_tol": 0.05
+      },
+      "launch_speed_m_s": {
+        "value": 4.026474885057648,
+        "abs_tol": 0.02
+      },
+      "launch_angle_deg": {
+        "value": 65.0260890941166,
+        "abs_tol": 0.8
+      }
+    },
+    "parameters": {
+      "g_m_s2": 9.81,
+      "launch_s": 0.1,
+      "end_s": 0.9166666666666666,
+      "vx_m_s": 1.7,
+      "vy_m_s": 3.65,
+      "launch_center_px": [
+        95,
+        430
+      ]
+    },
+    "capture_fps": 60,
+    "container_fps": 60,
+    "frames": 55,
+    "width_px": 880,
+    "height_px": 580,
+    "scale_px_per_m": 450,
+    "marker_radii_px": [
+      10.0
+    ],
+    "missing_frames": [],
+    "seed": null,
+    "jitter_std_px": 0.0,
+    "smear_width_px": 0
+  },
+  "projectile_degraded_left.mp4": {
+    "status": "ok",
+    "quantities": {
+      "g_m_s2": {
+        "value": 9.81,
+        "abs_tol": 0.15
+      },
+      "launch_speed_m_s": {
+        "value": 4.047838929601819,
+        "abs_tol": 0.06
+      },
+      "launch_angle_deg": {
+        "value": 115.61548432064217,
+        "abs_tol": 2.5
+      }
+    },
+    "parameters": {
+      "g_m_s2": 9.81,
+      "launch_s": 0.1,
+      "end_s": 0.9166666666666666,
+      "vx_m_s": -1.75,
+      "vy_m_s": 3.65,
+      "launch_center_px": [
+        785,
+        430
+      ]
+    },
+    "capture_fps": 60,
+    "container_fps": 30.0,
+    "frames": 55,
+    "width_px": 880,
+    "height_px": 580,
+    "scale_px_per_m": 450,
+    "marker_radii_px": [
+      10.0
+    ],
+    "missing_frames": [
+      3,
+      10,
+      15,
+      17,
+      19,
+      21,
+      28,
+      50
+    ],
+    "seed": 2026120301,
+    "jitter_std_px": 1.0,
+    "smear_width_px": 6
+  },
+  "atwood_clean_down.mp4": {
+    "status": "ok",
+    "quantities": {
+      "acceleration_m_s2": {
+        "value": 1.486363636363636,
+        "abs_tol": 0.05
+      },
+      "g_m_s2": {
+        "value": 9.81,
+        "abs_tol": 0.33000000000000007
+      }
+    },
+    "parameters": {
+      "mass1_kg": 0.19,
+      "mass2_kg": 0.14,
+      "pulley_equivalent_mass_kg": 0.0,
+      "g_m_s2": 9.81,
+      "v1_down_m_s": 0.09,
+      "initial_y_px": [
+        85,
+        455
+      ]
+    },
+    "capture_fps": 60,
+    "container_fps": 60,
+    "frames": 53,
+    "width_px": 574,
+    "height_px": 520,
+    "scale_px_per_m": 450,
+    "marker_radii_px": [
+      12,
+      12
+    ],
+    "missing_frames": [],
+    "seed": null,
+    "jitter_std_px": 0.0,
+    "smear_width_px": 0
+  },
+  "atwood_degraded_up.mp4": {
+    "status": "ok",
+    "quantities": {
+      "acceleration_m_s2": {
+        "value": -1.763595505617978,
+        "abs_tol": 0.15
+      },
+      "g_m_s2": {
+        "value": 9.81,
+        "abs_tol": 0.8343749999999999
+      }
+    },
+    "parameters": {
+      "mass1_kg": 0.15,
+      "mass2_kg": 0.23,
+      "pulley_equivalent_mass_kg": 0.065,
+      "g_m_s2": 9.81,
+      "v1_down_m_s": -0.07,
+      "initial_y_px": [
+        455,
+        85
+      ]
+    },
+    "capture_fps": 60,
+    "container_fps": 30.0,
+    "frames": 53,
+    "width_px": 574,
+    "height_px": 520,
+    "scale_px_per_m": 450,
+    "marker_radii_px": [
+      12,
+      12
+    ],
+    "missing_frames": [
+      13,
+      19,
+      20,
+      22,
+      24,
+      26,
+      34,
+      44
+    ],
+    "seed": 2026120302,
+    "jitter_std_px": 1.0,
+    "smear_width_px": 6
+  },
+  "collision_clean.mp4": {
+    "status": "ok",
+    "quantities": {
+      "velocity1_before_m_s": {
+        "value": 0.83,
+        "abs_tol": 0.02
+      },
+      "velocity2_before_m_s": {
+        "value": -0.35,
+        "abs_tol": 0.02
+      },
+      "velocity1_after_m_s": {
+        "value": -0.3415282051282051,
+        "abs_tol": 0.02
+      },
+      "velocity2_after_m_s": {
+        "value": 0.5552717948717949,
+        "abs_tol": 0.02
+      },
+      "restitution": {
+        "value": 0.76,
+        "abs_tol": 0.05
+      },
+      "momentum_before_kg_m_s": {
+        "value": 0.0641,
+        "abs_tol": 0.0078000000000000005
+      },
+      "momentum_after_kg_m_s": {
+        "value": 0.0641,
+        "abs_tol": 0.0078000000000000005
+      },
+      "momentum_change_kg_m_s": {
+        "value": 0.0,
+        "abs_tol": 0.015600000000000001
+      }
+    },
+    "parameters": {
+      "mass1_kg": 0.17,
+      "mass2_kg": 0.22,
+      "impact_s": 0.6,
+      "impact_center_px": [
+        359,
+        154
+      ],
+      "before_s": [
+        0.08,
+        0.47
+      ],
+      "after_s": [
+        0.73,
+        1.12
+      ],
+      "restitution": 0.76,
+      "external_impulse_kg_m_s": 0.0
+    },
+    "capture_fps": 60,
+    "container_fps": 60,
+    "frames": 73,
+    "width_px": 710,
+    "height_px": 280,
+    "scale_px_per_m": 440,
+    "marker_radii_px": [
+      11.5,
+      11.5
+    ],
+    "missing_frames": [],
+    "seed": null,
+    "jitter_std_px": 0.0,
+    "smear_width_px": 0
+  },
+  "collision_degraded_loss.mp4": {
+    "status": "ok",
+    "quantities": {
+      "velocity1_before_m_s": {
+        "value": 1.01,
+        "abs_tol": 0.05
+      },
+      "velocity2_before_m_s": {
+        "value": -0.29,
+        "abs_tol": 0.05
+      },
+      "velocity1_after_m_s": {
+        "value": -0.5046382978723405,
+        "abs_tol": 0.05
+      },
+      "velocity2_after_m_s": {
+        "value": 0.37936170212765963,
+        "abs_tol": 0.05
+      },
+      "restitution": {
+        "value": 0.68,
+        "abs_tol": 0.12
+      },
+      "momentum_before_kg_m_s": {
+        "value": 0.12370000000000002,
+        "abs_tol": 0.023500000000000004
+      },
+      "momentum_after_kg_m_s": {
+        "value": 0.0015000000000000013,
+        "abs_tol": 0.023500000000000004
+      },
+      "momentum_change_kg_m_s": {
+        "value": -0.12220000000000002,
+        "abs_tol": 0.04700000000000001
+      }
+    },
+    "parameters": {
+      "mass1_kg": 0.2,
+      "mass2_kg": 0.27,
+      "impact_s": 0.6,
+      "impact_center_px": [
+        359,
+        154
+      ],
+      "before_s": [
+        0.08,
+        0.47
+      ],
+      "after_s": [
+        0.73,
+        1.12
+      ],
+      "restitution": 0.68,
+      "external_impulse_kg_m_s": -0.12220000000000002
+    },
+    "capture_fps": 60,
+    "container_fps": 30.0,
+    "frames": 73,
+    "width_px": 710,
+    "height_px": 280,
+    "scale_px_per_m": 440,
+    "marker_radii_px": [
+      11.5,
+      11.5
+    ],
+    "missing_frames": [
+      2,
+      10,
+      16,
+      37,
+      46,
+      49,
+      56,
+      60,
+      61,
+      63,
+      64
+    ],
+    "seed": 2026120303,
+    "jitter_std_px": 1.0,
+    "smear_width_px": 6
+  },
+  "coupled_clean.mp4": {
+    "status": "ok",
+    "quantities": {
+      "frequency_in_hz": {
+        "value": 0.8,
+        "abs_tol": 0.004
+      },
+      "frequency_anti_hz": {
+        "value": 1.05,
+        "abs_tol": 0.00525
+      },
+      "beat_period_s": {
+        "value": 4.0,
+        "abs_tol": 0.15368639667704898
+      },
+      "coupling": {
+        "value": 0.2654232424677187,
+        "abs_tol": 0.009320009494740877
+      }
+    },
+    "parameters": {
+      "frequency_in_hz": 0.8,
+      "frequency_anti_hz": 1.05,
+      "amplitude_in_px": 28,
+      "amplitude_anti_px": 23,
+      "phase_in_rad": 0.2,
+      "phase_anti_rad": 1.1,
+      "length_px": 175,
+      "pivots_px": [
+        [
+          192,
+          40
+        ],
+        [
+          436,
+          40
+        ]
+      ]
+    },
+    "capture_fps": 30,
+    "container_fps": 30,
+    "frames": 360,
+    "width_px": 628,
+    "height_px": 272,
+    "scale_px_per_m": 450,
+    "marker_radii_px": [
+      10,
+      10
+    ],
+    "missing_frames": [],
+    "seed": null,
+    "jitter_std_px": 0.0,
+    "smear_width_px": 0
+  },
+  "coupled_degraded.mp4": {
+    "status": "ok",
+    "quantities": {
+      "frequency_in_hz": {
+        "value": 0.8,
+        "abs_tol": 0.008
+      },
+      "frequency_anti_hz": {
+        "value": 1.05,
+        "abs_tol": 0.0105
+      },
+      "beat_period_s": {
+        "value": 4.0,
+        "abs_tol": 0.319654427645788
+      },
+      "coupling": {
+        "value": 0.2654232424677187,
+        "abs_tol": 0.018688347648980558
+      }
+    },
+    "parameters": {
+      "frequency_in_hz": 0.8,
+      "frequency_anti_hz": 1.05,
+      "amplitude_in_px": 28,
+      "amplitude_anti_px": 23,
+      "phase_in_rad": 0.2,
+      "phase_anti_rad": 1.1,
+      "length_px": 175,
+      "pivots_px": [
+        [
+          192,
+          40
+        ],
+        [
+          436,
+          40
+        ]
+      ]
+    },
+    "capture_fps": 30,
+    "container_fps": 15.0,
+    "frames": 360,
+    "width_px": 628,
+    "height_px": 272,
+    "scale_px_per_m": 450,
+    "marker_radii_px": [
+      10,
+      10
+    ],
+    "missing_frames": [
+      29,
+      33,
+      46,
+      53,
+      55,
+      56,
+      58,
+      59,
+      65,
+      76,
+      83,
+      85,
+      90,
+      92,
+      95,
+      98,
+      101,
+      102,
+      108,
+      110,
+      113,
+      115,
+      119,
+      132,
+      136,
+      141,
+      143,
+      150,
+      163,
+      166,
+      180,
+      189,
+      195,
+      201,
+      203,
+      212,
+      222,
+      242,
+      248,
+      250,
+      259,
+      263,
+      285,
+      288,
+      290,
+      295,
+      296,
+      311,
+      313,
+      327,
+      335,
+      339,
+      346,
+      352
+    ],
+    "seed": 2026120304,
+    "jitter_std_px": 1.0,
+    "smear_width_px": 6
+  },
+  "coupled_single_mode.mp4": {
+    "status": "needs_measurement",
+    "quantities": {},
+    "parameters": {
+      "frequency_in_hz": 0.8,
+      "frequency_anti_hz": 1.05,
+      "amplitude_in_px": 28,
+      "amplitude_anti_px": 0,
+      "phase_in_rad": 0.2,
+      "phase_anti_rad": 1.1,
+      "length_px": 175,
+      "pivots_px": [
+        [
+          192,
+          40
+        ],
+        [
+          436,
+          40
+        ]
+      ]
+    },
+    "capture_fps": 30,
+    "container_fps": 30,
+    "frames": 360,
+    "width_px": 628,
+    "height_px": 272,
+    "scale_px_per_m": 450,
+    "marker_radii_px": [
+      10,
+      10
+    ],
+    "missing_frames": [],
+    "seed": null,
+    "jitter_std_px": 0.0,
+    "smear_width_px": 0
+  },
+  "stokes_clean.mp4": {
+    "status": "ok",
+    "quantities": {
+      "terminal_speed_m_s": {
+        "value": 0.009934895833333334,
+        "abs_tol": 0.00019869791666666668
+      },
+      "viscosity_pa_s": {
+        "value": 0.48,
+        "abs_tol": 0.0096
+      },
+      "reynolds": {
+        "value": 0.051744249131944454,
+        "abs_tol": 0.0021120101686507966
+      }
+    },
+    "parameters": {
+      "diameter_m": 0.0025,
+      "sphere_density_kg_m3": 2400.0,
+      "fluid_density_kg_m3": 1000.0,
+      "vessel_width_m": 0.14,
+      "g_m_s2": 9.81,
+      "start_s": 0.3,
+      "end_s": 2.2,
+      "viscosity_pa_s": 0.48,
+      "reynolds": 0.051744249131944454,
+      "relaxation_time_s": 0.0017361111111111112,
+      "initial_y_px": 74
+    },
+    "capture_fps": 60,
+    "container_fps": 60,
+    "frames": 132,
+    "width_px": 420,
+    "height_px": 420,
+    "scale_px_per_m": 12000,
+    "marker_radii_px": [
+      15.0
+    ],
+    "missing_frames": [],
+    "seed": null,
+    "jitter_std_px": 0.0,
+    "smear_width_px": 0
+  },
+  "stokes_degraded.mp4": {
+    "status": "ok",
+    "quantities": {
+      "terminal_speed_m_s": {
+        "value": 0.009934895833333334,
+        "abs_tol": 0.0004967447916666667
+      },
+      "viscosity_pa_s": {
+        "value": 0.48,
+        "abs_tol": 0.024
+      },
+      "reynolds": {
+        "value": 0.051744249131944454,
+        "abs_tol": 0.005446763066520474
+      }
+    },
+    "parameters": {
+      "diameter_m": 0.0025,
+      "sphere_density_kg_m3": 2400.0,
+      "fluid_density_kg_m3": 1000.0,
+      "vessel_width_m": 0.14,
+      "g_m_s2": 9.81,
+      "start_s": 0.3,
+      "end_s": 2.2,
+      "viscosity_pa_s": 0.48,
+      "reynolds": 0.051744249131944454,
+      "relaxation_time_s": 0.0017361111111111112,
+      "initial_y_px": 74
+    },
+    "capture_fps": 60,
+    "container_fps": 30.0,
+    "frames": 132,
+    "width_px": 420,
+    "height_px": 420,
+    "scale_px_per_m": 12000,
+    "marker_radii_px": [
+      15.0
+    ],
+    "missing_frames": [
+      4,
+      6,
+      9,
+      22,
+      27,
+      32,
+      36,
+      40,
+      58,
+      62,
+      66,
+      77,
+      81,
+      86,
+      103,
+      104,
+      108,
+      118,
+      126,
+      128
+    ],
+    "seed": 2026120305,
+    "jitter_std_px": 1.0,
+    "smear_width_px": 6
+  },
+  "stokes_missing_diameter.mp4": {
+    "status": "needs_measurement",
+    "quantities": {},
+    "parameters": {
+      "diameter_m": 0.0025,
+      "sphere_density_kg_m3": 2400.0,
+      "fluid_density_kg_m3": 1000.0,
+      "vessel_width_m": 0.14,
+      "g_m_s2": 9.81,
+      "start_s": 0.3,
+      "end_s": 2.2,
+      "viscosity_pa_s": 0.48,
+      "reynolds": 0.051744249131944454,
+      "relaxation_time_s": 0.0017361111111111112,
+      "initial_y_px": 74
+    },
+    "capture_fps": 60,
+    "container_fps": 60,
+    "frames": 132,
+    "width_px": 420,
+    "height_px": 420,
+    "scale_px_per_m": 12000,
+    "marker_radii_px": [
+      15.0
+    ],
+    "missing_frames": [],
+    "seed": null,
+    "jitter_std_px": 0.0,
+    "smear_width_px": 0
+  },
+  "fall_damaged.mp4": {
+    "status": "error",
+    "quantities": {},
+    "parameters": {
+      "damage": "invalid_mp4"
+    }
+  }
+}

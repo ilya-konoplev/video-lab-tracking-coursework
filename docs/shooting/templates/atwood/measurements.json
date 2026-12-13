@@ -1,0 +1,17 @@
+{
+  "atwood_01.mp4": {
+    "model": "atwood",
+    "fps": null,
+    "fps_rel_unc": null,
+    "start_s": 0,
+    "end_s": null,
+    "mass1_kg": null,
+    "mass1_unc_kg": null,
+    "mass2_kg": null,
+    "mass2_unc_kg": null,
+    "pulley_equivalent_mass_kg": null,
+    "pulley_equivalent_mass_unc_kg": null,
+    "ball_config": null,
+    "ruler": "ruler_atwood_01.json"
+  }
+}

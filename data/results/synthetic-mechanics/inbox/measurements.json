@@ -1,0 +1,326 @@
+{
+  "incline_clean_accelerating.mp4": {
+    "ruler": {
+      "points_px": [
+        [
+          88.87341496986443,
+          124.23161572679972
+        ],
+        [
+          619.0634703863047,
+          371.4632988451089
+        ]
+      ],
+      "length_m": 0.9
+    },
+    "angle_deg": 25.0,
+    "g_m_s2": 9.81
+  },
+  "incline_clean_decelerating.mp4": {
+    "ruler": {
+      "points_px": [
+        [
+          679.1265850301356,
+          124.23161572679972
+        ],
+        [
+          148.93652961369537,
+          371.4632988451089
+        ]
+      ],
+      "length_m": 0.9
+    },
+    "angle_deg": 25.0,
+    "g_m_s2": 9.81
+  },
+  "incline_degraded.mp4": {
+    "ruler": {
+      "points_px": [
+        [
+          88.87341496986443,
+          124.23161572679972
+        ],
+        [
+          619.0634703863047,
+          371.4632988451089
+        ]
+      ],
+      "length_m": 0.9,
+      "length_unc_m": 0.001,
+      "click_unc_px": 0.5
+    },
+    "angle_deg": 25.0,
+    "g_m_s2": 9.81,
+    "fps": 60,
+    "fps_rel_unc": 0.002,
+    "angle_unc_deg": 0.2,
+    "g_unc_m_s2": 0.01
+  },
+  "fall_clean.mp4": {
+    "ruler": {
+      "points_px": [
+        [
+          65,
+          75
+        ],
+        [
+          65,
+          615
+        ]
+      ],
+      "length_m": 1.2
+    },
+    "fall_start_s": 0.0
+  },
+  "bounce_clean.mp4": {
+    "ruler": {
+      "points_px": [
+        [
+          60,
+          75
+        ],
+        [
+          60,
+          475
+        ]
+      ],
+      "length_m": 0.8
+    },
+    "fall_start_s": 0.0,
+    "first_contact_s": 0.4
+  },
+  "pendulum_clean.mp4": {
+    "length_m": 0.6
+  },
+  "spring_clean.mp4": {
+    "mass_kg": 0.2,
+    "spring_mass_kg": 0.03
+  },
+  "projectile_clean_right.mp4": {
+    "ruler": {
+      "points_px": [
+        [
+          130,
+          555
+        ],
+        [
+          670,
+          555
+        ]
+      ],
+      "length_m": 1.2
+    },
+    "ruler_axis": "horizontal",
+    "launch_s": 0.1,
+    "start_s": 0.1,
+    "end_s": 0.9166666666666666
+  },
+  "projectile_degraded_left.mp4": {
+    "ruler": {
+      "points_px": [
+        [
+          130,
+          555
+        ],
+        [
+          670,
+          555
+        ]
+      ],
+      "length_m": 1.2,
+      "length_unc_m": 0.0012,
+      "click_unc_px": 0.5
+    },
+    "ruler_axis": "horizontal",
+    "launch_s": 0.1,
+    "start_s": 0.1,
+    "end_s": 0.9166666666666666,
+    "fps": 60,
+    "fps_rel_unc": 0.002
+  },
+  "atwood_clean_down.mp4": {
+    "ruler": {
+      "points_px": [
+        [
+          102,
+          65
+        ],
+        [
+          102,
+          470
+        ]
+      ],
+      "length_m": 0.9
+    },
+    "mass1_kg": 0.19,
+    "mass2_kg": 0.14,
+    "pulley_equivalent_mass_kg": 0.0
+  },
+  "atwood_degraded_up.mp4": {
+    "ruler": {
+      "points_px": [
+        [
+          102,
+          65
+        ],
+        [
+          102,
+          470
+        ]
+      ],
+      "length_m": 0.9,
+      "length_unc_m": 0.0009000000000000001,
+      "click_unc_px": 0.5
+    },
+    "mass1_kg": 0.15,
+    "mass2_kg": 0.23,
+    "pulley_equivalent_mass_kg": 0.065,
+    "fps": 60,
+    "fps_rel_unc": 0.002
+  },
+  "collision_clean.mp4": {
+    "ruler": {
+      "points_px": [
+        [
+          90,
+          211
+        ],
+        [
+          618,
+          211
+        ]
+      ],
+      "length_m": 1.2
+    },
+    "mass1_kg": 0.17,
+    "mass2_kg": 0.22,
+    "before_s": [
+      0.08,
+      0.47
+    ],
+    "after_s": [
+      0.73,
+      1.12
+    ]
+  },
+  "collision_degraded_loss.mp4": {
+    "ruler": {
+      "points_px": [
+        [
+          90,
+          211
+        ],
+        [
+          618,
+          211
+        ]
+      ],
+      "length_m": 1.2,
+      "length_unc_m": 0.0012,
+      "click_unc_px": 0.5
+    },
+    "mass1_kg": 0.2,
+    "mass2_kg": 0.27,
+    "before_s": [
+      0.08,
+      0.47
+    ],
+    "after_s": [
+      0.73,
+      1.12
+    ],
+    "fps": 60,
+    "fps_rel_unc": 0.002
+  },
+  "coupled_clean.mp4": {},
+  "coupled_degraded.mp4": {
+    "fps": 30,
+    "fps_rel_unc": 0.002
+  },
+  "coupled_single_mode.mp4": {},
+  "stokes_clean.mp4": {
+    "ruler": {
+      "points_px": [
+        [
+          110,
+          82
+        ],
+        [
+          110,
+          382
+        ]
+      ],
+      "length_m": 0.025
+    },
+    "diameter_m": 0.0025,
+    "sphere_density_kg_m3": 2400.0,
+    "fluid_density_kg_m3": 1000.0,
+    "vessel_width_m": 0.14,
+    "g_m_s2": 9.81,
+    "start_s": 0.3,
+    "end_s": 2.2
+  },
+  "stokes_degraded.mp4": {
+    "ruler": {
+      "points_px": [
+        [
+          110,
+          82
+        ],
+        [
+          110,
+          382
+        ]
+      ],
+      "length_m": 0.025,
+      "length_unc_m": 2.5e-05,
+      "click_unc_px": 0.5
+    },
+    "diameter_m": 0.0025,
+    "sphere_density_kg_m3": 2400.0,
+    "fluid_density_kg_m3": 1000.0,
+    "vessel_width_m": 0.14,
+    "g_m_s2": 9.81,
+    "start_s": 0.3,
+    "end_s": 2.2,
+    "fps": 60,
+    "fps_rel_unc": 0.002
+  },
+  "stokes_missing_diameter.mp4": {
+    "ruler": {
+      "points_px": [
+        [
+          110,
+          82
+        ],
+        [
+          110,
+          382
+        ]
+      ],
+      "length_m": 0.025
+    },
+    "sphere_density_kg_m3": 2400.0,
+    "fluid_density_kg_m3": 1000.0,
+    "vessel_width_m": 0.14,
+    "g_m_s2": 9.81,
+    "start_s": 0.3,
+    "end_s": 2.2
+  },
+  "fall_damaged.mp4": {
+    "model": "fall",
+    "ruler": {
+      "points_px": [
+        [
+          65,
+          75
+        ],
+        [
+          65,
+          615
+        ]
+      ],
+      "length_m": 1.2
+    }
+  }
+}

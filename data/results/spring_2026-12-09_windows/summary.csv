@@ -1,0 +1,6 @@
+source,video,model,status,period_s,g_m_s2,k_n_m,valid_frames,frames,reason,report,acceleration_m_s2,mu,result
+recorded,IMG_0532.MOV,spring,ok,0.415174165826103,,8.597155795286225,1800,1800,,IMG_0532.MOV/spring.json,,,IMG_0532.MOV/result.json
+recorded,IMG_0533.MOV,spring,ok,0.41647142790481734,,8.543680845298232,1632,1632,,IMG_0533.MOV/spring.json,,,IMG_0533.MOV/result.json
+recorded,IMG_0534.MOV,spring,ok,0.41679584118323365,,8.53038606368915,1920,1920,,IMG_0534.MOV/spring.json,,,IMG_0534.MOV/result.json
+recorded,IMG_0535.MOV,spring,ok,0.4167039558639651,,8.534148464567465,1632,1632,,IMG_0535.MOV/spring.json,,,IMG_0535.MOV/result.json
+recorded,IMG_0536.MOV,spring,ok,0.4174044501731213,,8.505528232350034,2760,2760,,IMG_0536.MOV/spring.json,,,IMG_0536.MOV/result.json

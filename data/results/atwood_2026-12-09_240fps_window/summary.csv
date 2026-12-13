@@ -1,0 +1,2 @@
+source,video,model,status,period_s,g_m_s2,k_n_m,valid_frames,frames,reason,report,acceleration_m_s2,mu,result
+recorded,IMG_0519.MOV,atwood,needs_measurement,,,,196,196,Отметьте две точки эталона в плоскости движения и укажите расстояние между ними.,IMG_0519.MOV/result.json,,,IMG_0519.MOV/result.json

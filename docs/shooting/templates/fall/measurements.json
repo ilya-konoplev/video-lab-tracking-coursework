@@ -1,0 +1,13 @@
+{
+  "fall_01.mp4": {
+    "model": "fall",
+    "fps": null,
+    "fps_rel_unc": null,
+    "start_s": 0,
+    "end_s": null,
+    "ball_config": null,
+    "fall_start_s": null,
+    "first_contact_s": null,
+    "ruler": "ruler_fall_01.json"
+  }
+}

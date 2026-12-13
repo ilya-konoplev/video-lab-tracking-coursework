@@ -1,0 +1,16 @@
+{
+  "collision_01.mp4": {
+    "model": "collision",
+    "fps": null,
+    "fps_rel_unc": null,
+    "mass1_kg": null,
+    "mass1_unc_kg": null,
+    "mass2_kg": null,
+    "mass2_unc_kg": null,
+    "before_s": null,
+    "after_s": null,
+    "ball1_config": null,
+    "ball2_config": null,
+    "ruler": "ruler_collision_01.json"
+  }
+}

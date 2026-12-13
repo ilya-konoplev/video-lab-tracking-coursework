@@ -1,0 +1,15 @@
+{
+  "incline_01.mp4": {
+    "model": "incline",
+    "fps": null,
+    "fps_rel_unc": null,
+    "start_s": 0,
+    "end_s": null,
+    "angle_deg": null,
+    "angle_unc_deg": null,
+    "g_unc_m_s2": null,
+    "block_config": null,
+    "ruler": "ruler_incline_01.json",
+    "g_m_s2": 9.81
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "spring_01.mp4": {
+    "model": "spring",
+    "fps": null,
+    "fps_rel_unc": null,
+    "start_s": 0,
+    "end_s": null,
+    "mass_kg": null,
+    "mass_unc_kg": null,
+    "spring_mass_kg": null,
+    "spring_mass_unc_kg": null,
+    "bob_config": null
+  }
+}
